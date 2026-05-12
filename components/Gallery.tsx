@@ -7,7 +7,11 @@ import { siteConfig } from '@/config/site'
 
 const galleryImages = siteImages.gallery.map((src, i) => ({
   src,
-  alt: ['Matcha Latte', 'Croissant', 'Tostón almendrado', 'Croissant de pistacho', 'Bowls y ensaladas', 'Tarta vasca'][i] ?? `Foto ${i + 1}`,
+  alt: [
+    'Matcha Latte', 'Croissant', 'Tostón almendrado', 'Croissant de pistacho',
+    'Bowls y ensaladas', 'Tarta vasca', 'Medrado Café', 'Pastelería',
+    'Specialty Coffee', 'Interior', 'Platos', 'Detalle',
+  ][i] ?? `Foto ${i + 1}`,
 }))
 
 export default function Gallery() {
