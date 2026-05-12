@@ -38,7 +38,38 @@ const reviewsByLocation: Record<string, Review[]> = {
       text: 'Comimos la torta vasca, el açaí y el sandwich de chipa con mortadela de pistacho y todo estuvo 10 puntos. Un lindo lugar para trabajar y la atención de Ros fue muy amable.',
     },
   ],
-  caballito: [],
+  caballito: [
+    {
+      name: 'Kaefe Sauri',
+      time: 'hace 4 meses',
+      text: 'Es mi cafetería favorita del barrio, y sin dudas tienen el mejor café. Todo lo que sirven es exquisito. Recomiendo especialmente del sector de pastelería la torta vasca y la danesa con pastelera y frutos rojos, aunque tuve el placer de probar toda la carta y nunca defrauda. Voy desde que inauguraron y la atención siempre fue excelente por parte de todo el equipo. Destaco especialmente la amabilidad de Ale. Dato no menor: tienen leche deslactosada y leche de almendras casera, que es riquísima.',
+    },
+    {
+      name: 'Vicky Argui',
+      time: 'hace 4 meses',
+      text: 'Hermoso cafecito en el barrio con comida riquísima. Pedimos una medialuna con jyq que estaba calentita y con el queso derretido y un tostón con salmon que estaba RE bien servido. Los cafes de verano super originales. Volvere y recomendaré seguro. Lau nos atendió re bien, re atenta y simpatica.',
+    },
+    {
+      name: 'Iván Zimberlin',
+      time: 'hace 2 meses',
+      text: 'Muy lindo muy rico muy amigable todo. Me comí un chipá con queso y tomatitos y pesto ultra rico y lo bajé con un ultra frapuccino. La mesera Zoe me ayudó a elegir qué pedir con mucho criterio. Me rellenaron la botellita de la bici con agua fría. 10/10.',
+    },
+    {
+      name: 'Sofía Lourido',
+      time: 'hace 5 meses',
+      text: 'Nos encantó el lugar. Muy lindo decorado y bien cuidado. Pedimos: tostón caprese, croissant, cookie de pistacho y iced latte. Todo estaba muy rico. El servicio muy bueno, las chicas que nos atendieron muy amables. Sin duda volveríamos, súper recomendable.',
+    },
+    {
+      name: 'Melisa Fernández',
+      time: 'hace 4 meses',
+      text: 'Siempre todo espectacular. Soy vecina de la zona y cada comida más rica que la otra. Zoe nos atendió super bien y fue muy amable. Eso se valora!!! Volveré. la tarta vasca 10/10.',
+    },
+    {
+      name: 'Gina Zampaloni',
+      time: 'hace 3 meses',
+      text: 'Es una esquina súper tranquila. El ambiente es muy lindo y la atención por parte de Zoe fue excelente y muy amable. Fuimos a merendar y nos encantó. Era la primera vez y sin dudas vamos a volver. Todo estaba muy rico, abundante y se destaca especialmente la calidad.',
+    },
+  ],
 }
 
 function Stars() {
