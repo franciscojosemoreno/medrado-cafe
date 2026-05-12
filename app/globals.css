@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F5EDD8;
+  color: #0A1A10;
+}
+
+::selection {
+  background-color: #0A4A35;
+  color: #F5EDD8;
+}
+
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-12;
+  }
+
+  .section-label {
+    @apply font-sans text-xs font-bold tracking-[0.3em] uppercase text-forest-800 mb-4 block;
+  }
+
+  .section-title {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl text-forest-900 leading-tight font-bold;
+  }
+
+  .btn-primary {
+    @apply inline-block bg-forest-800 text-cream-200 px-8 py-3 font-sans font-bold tracking-[0.2em] uppercase text-xs hover:bg-forest-900 transition-colors duration-200;
+  }
+
+  .btn-outline {
+    @apply inline-block border-2 border-cream-200 text-cream-200 px-8 py-3 font-sans font-bold tracking-[0.2em] uppercase text-xs hover:bg-cream-200 hover:text-forest-900 transition-all duration-200;
+  }
+
+  .btn-sun {
+    @apply inline-block bg-sun-400 text-forest-900 px-8 py-3 font-sans font-bold tracking-[0.2em] uppercase text-xs hover:bg-sun-500 transition-colors duration-200;
+  }
+}
