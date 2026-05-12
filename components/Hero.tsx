@@ -24,17 +24,12 @@ export default function Hero() {
           transition={{ duration: 0.9, ease: 'easeOut' }}
           className="flex flex-col items-center"
         >
-          {/* Location badge */}
-          <div className="border border-cream-200/40 px-8 py-2 mb-10">
-            <span className="font-sans text-xs tracking-[0.4em] uppercase text-cream-300">
-              BS · AS · Argentina
-            </span>
-          </div>
-
-          {/* Brand name */}
-          <h1 className="font-display font-extrabold text-[5rem] sm:text-9xl md:text-[10rem] text-cream-100 leading-none tracking-tight mb-6">
-            MEDRADO
-          </h1>
+          {/* Logo wordmark */}
+          <img
+            src="/images/logo.jpg"
+            alt="Medrado Café"
+            className="w-72 sm:w-96 md:w-[480px] mb-10 object-contain"
+          />
 
           {/* Tagline */}
           <div className="flex items-center gap-5 mb-10">

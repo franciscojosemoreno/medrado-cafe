@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Playfair_Display, Plus_Jakarta_Sans, Syne } from 'next/font/google'
+import { Playfair_Display, Plus_Jakarta_Sans, Unbounded } from 'next/font/google'
 import './globals.css'
 
 const playfair = Playfair_Display({
@@ -14,9 +14,10 @@ const jakarta = Plus_Jakarta_Sans({
   display: 'swap',
 })
 
-const syne = Syne({
+const unbounded = Unbounded({
   subsets: ['latin'],
-  variable: '--font-syne',
+  weight: ['700', '900'],
+  variable: '--font-unbounded',
   display: 'swap',
 })
 
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es">
-      <body className={`${playfair.variable} ${jakarta.variable} ${syne.variable} font-sans`}>
+      <body className={`${playfair.variable} ${jakarta.variable} ${unbounded.variable} font-sans`}>
         {children}
       </body>
     </html>

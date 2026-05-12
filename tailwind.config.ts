@@ -37,7 +37,7 @@ const config: Config = {
       fontFamily: {
         sans:    ['var(--font-jakarta)', 'system-ui', 'sans-serif'],
         serif:   ['var(--font-playfair)', 'Georgia', 'serif'],
-        display: ['var(--font-syne)', 'sans-serif'],
+        display: ['var(--font-unbounded)', 'sans-serif'],
       },
     },
   },
